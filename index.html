@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091222">
+  <meta name="description" content="ServerGuard — учебный проект сервиса защиты серверной инфраструктуры. Архитектура, возможности, лабораторные работы и REST API.">
+  <title>ServerGuard — Визитка проекта</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="shell" id="top">
+    <aside class="sidebar" id="sidebar">
+      <a href="#top" class="brand" aria-label="ServerGuard — наверх">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span class="brand-copy"><strong>SERVER<span>GUARD</span></strong><small>ПРОЕКТ · ИИ-24 · 2026</small></span>
+      </a>
+      <p class="sidebar-label">НАВИГАЦИЯ</p>
+      <nav class="site-nav" aria-label="По странице">
+        <a href="#top" class="nav-link is-active"><span class="nav-num">00</span><span>Главная</span></a>
+        <a href="#about" class="nav-link"><span class="nav-num">01</span><span>О проекте</span></a>
+        <a href="#capabilities" class="nav-link"><span class="nav-num">02</span><span>Возможности</span></a>
+        <a href="#workflow" class="nav-link"><span class="nav-num">03</span><span>Принцип работы</span></a>
+        <a href="#materials" class="nav-link"><span class="nav-num">04</span><span>Материалы</span></a>
+        <a href="#author" class="nav-link"><span class="nav-num">05</span><span>Разработчик</span></a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-bottom">
+        <div class="status-pip"><span class="pip"></span> Учебная модель · Demo</div>
+        <p>Визитка проекта ServerGuard. Полная версия открывается на основном сайте.</p>
+        <a href="https://bot5.fbot.pw/" class="sidebar-link" target="_blank" rel="noopener noreferrer">Основной сайт <span>↗</span></a>
+      </div>
+    </aside>
+
+    <main class="main" id="content">
+      <header class="topbar">
+        <span class="breadcrumb"><span class="breadcrumb-square"></span> SERVERGUARD <span class="breadcrumb-slash">/</span> ВИЗИТКА ПРОЕКТА</span>
+        <a href="https://bot5.fbot.pw/" target="_blank" rel="noopener noreferrer" class="topbar-link">Перейти на основной сайт <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> ПРОЕКТИРОВАНИЕ ИНФОРМАЦИОННЫХ СИСТЕМ</span>
+          <h1 id="hero-title">SERVER<span>GUARD</span><br><em>Защита серверов —<br>от события до решения.</em></h1>
+          <p>Концепция единой платформы для мониторинга серверов, обнаружения сетевых угроз и управления реагированием на инциденты.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://bot5.fbot.pw/" target="_blank" rel="noopener noreferrer">Открыть проект <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#about">Узнать больше <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-tags"><span>WAF / Firewall</span><span>DDoS</span><span>SIEM</span><span>IDS / IPS</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Схема учебной модели защиты серверов">
+          <div class="visual-head"><span><span class="mini-dot"></span> SYSTEM OVERVIEW</span><span class="visual-head-right">DEMO / 2026</span></div>
+          <div class="radar-board">
+            <div class="radar-circles" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="radar-spoke r1" aria-hidden="true"></div><div class="radar-spoke r2" aria-hidden="true"></div><div class="radar-spoke r3" aria-hidden="true"></div><div class="radar-spoke r4" aria-hidden="true"></div>
+            <div class="orb orb-main"><span class="orb-symbol">✦</span><b>SERVERGUARD</b><small>CORE</small></div>
+            <div class="orb orb-top"><span>⌁</span><b>МОНИТОРИНГ</b></div>
+            <div class="orb orb-left"><span>◈</span><b>ФИЛЬТРАЦИЯ</b></div>
+            <div class="orb orb-right"><span>⌘</span><b>РЕАГИРОВАНИЕ</b></div>
+            <div class="signal signal-one"></div><div class="signal signal-two"></div><div class="signal signal-three"></div>
+          </div>
+          <div class="visual-foot"><span>◉ &nbsp; СБОР СОБЫТИЙ</span><span>→</span><span>◎ &nbsp; АНАЛИЗ</span><span>→</span><span>▣ &nbsp; ЗАЩИТА</span></div>
+        </div>
+      </section>
+
+      <div class="stats" aria-label="Показатели проекта">
+        <div class="stat"><span class="stat-marker">01 / МОДЕЛИРОВАНИЕ</span><strong>08</strong><span>учебных лабораторных</span></div>
+        <div class="stat"><span class="stat-marker">02 / СЕРВЕР</span><strong>22</strong><span>REST-функции</span></div>
+        <div class="stat"><span class="stat-marker">03 / СТРУКТУРА</span><strong>25</strong><span>узлов интеллект-карты</span></div>
+        <div class="stat"><span class="stat-marker">04 / ПРОЦЕССЫ</span><strong>24</strong><span>связи MindMap</span></div>
+      </div>
+
+      <section id="about" class="section about-section">
+        <div class="section-heading"><div><span class="kicker">01 / КОНЦЕПЦИЯ</span><h2>О проекте</h2></div><p>Единая логика защиты — вместо разрозненных инструментов и процессов.</p></div>
+        <div class="about-grid">
+          <div class="about-primary card"><div class="card-spark">✦</div><h3>Одна система. Полная картина происходящего.</h3><p>ServerGuard объединяет сбор телеметрии, анализ событий безопасности, управление защитными политиками и фиксацию инцидентов в единую учебную модель.</p><div class="about-badges"><span>Архитектура</span><span>Моделирование</span><span>REST API</span></div></div>
+          <div class="about-secondary card"><span class="card-overline">ОСНОВНАЯ ЗАДАЧА</span><div class="big-quote">Обнаружить угрозу.<br><span>Принять меру.</span><br>Сохранить результат.</div><p>Проект описывает процесс реагирования от поступления события до формирования отчёта.</p></div>
+        </div>
+      </section>
+
+      <section id="capabilities" class="section">
+        <div class="section-heading"><div><span class="kicker">02 / МОДУЛИ</span><h2>Возможности системы</h2></div><p>Шесть функциональных направлений, представленных в интеллект-карте проекта.</p></div>
+        <div class="feature-grid">
+          <article class="feature card"><div class="feature-icon">⌁</div><div class="feature-index">01</div><h3>Мониторинг и SIEM</h3><p>Логи, метрики, корреляция событий и уведомления о подозрительной активности.</p><span class="feature-tag">НАБЛЮДЕНИЕ</span></article>
+          <article class="feature card"><div class="feature-icon">◈</div><div class="feature-index">02</div><h3>Сетевой периметр</h3><p>Firewall, WAF, фильтрация запросов и правила управления сетевым трафиком.</p><span class="feature-tag">КОНТРОЛЬ</span></article>
+          <article class="feature card"><div class="feature-icon">⇄</div><div class="feature-index">03</div><h3>DDoS-защита</h3><p>Ограничение частоты запросов и механизмы снижения нагрузки при атаках.</p><span class="feature-tag">УСТОЙЧИВОСТЬ</span></article>
+          <article class="feature card"><div class="feature-icon">◇</div><div class="feature-index">04</div><h3>Уязвимости</h3><p>Учёт проверок, обновлений и сигнатур как части жизненного цикла защиты.</p><span class="feature-tag">ПРОФИЛАКТИКА</span></article>
+          <article class="feature card"><div class="feature-icon">⊞</div><div class="feature-index">05</div><h3>Доступ и роли</h3><p>Модель разграничения прав, многофакторной аутентификации и защищённого доступа.</p><span class="feature-tag">ДОВЕРИЕ</span></article>
+          <article class="feature card"><div class="feature-icon">▣</div><div class="feature-index">06</div><h3>Инциденты и отчёты</h3><p>Регистрация событий, реагирование, уведомления и итоговая отчётность.</p><span class="feature-tag">РЕЗУЛЬТАТ</span></article>
+        </div>
+      </section>
+
+      <section id="workflow" class="section">
+        <div class="section-heading"><div><span class="kicker">03 / ЛОГИКА</span><h2>Как работает ServerGuard</h2></div><p>Упрощённая последовательность обработки инцидента в модели.</p></div>
+        <div class="pipeline card">
+          <div class="pipe-step"><div class="pipe-head"><span>01</span><span class="pipe-icon">⌁</span></div><h3>Сбор</h3><p>Телеметрия и логи серверов</p></div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-step"><div class="pipe-head"><span>02</span><span class="pipe-icon">◇</span></div><h3>Анализ</h3><p>Корреляция и поиск аномалий</p></div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-step"><div class="pipe-head"><span>03</span><span class="pipe-icon">◈</span></div><h3>Защита</h3><p>Применение политик WAF</p></div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-step"><div class="pipe-head"><span>04</span><span class="pipe-icon">▣</span></div><h3>Отчёт</h3><p>Журналирование и уведомление</p></div>
+        </div>
+      </section>
+
+      <section id="materials" class="section">
+        <div class="section-heading"><div><span class="kicker">04 / РЕЗУЛЬТАТЫ</span><h2>Изучить проект</h2></div><p>Полные учебные материалы и работающий REST API опубликованы на основном сайте.</p></div>
+        <div class="link-grid">
+          <a class="link-card card" href="https://bot5.fbot.pw/" target="_blank" rel="noopener noreferrer"><span class="link-card-type">ВЕБ-ПРОЕКТ</span><span class="link-card-arrow">↗</span><h3>Основной ServerGuard</h3><p>Сайт с восемью лабораторными, UML, DFD, IDEF0 и BPMN.</p><span class="link-card-bottom">Открыть сайт <span>→</span></span></a>
+          <a class="link-card card" href="https://bot5.fbot.pw/api-lab.html" target="_blank" rel="noopener noreferrer"><span class="link-card-type">NODE.JS · REST API</span><span class="link-card-arrow">↗</span><h3>API и MindMap</h3><p>22 POST-функции, JSON-узлы и интерактивная карта системы.</p><span class="link-card-bottom">Открыть API <span>→</span></span></a>
+          <a class="link-card card" href="https://bot5.fbot.pw/lab1.html" target="_blank" rel="noopener noreferrer"><span class="link-card-type">СТРУКТУРА СИСТЕМЫ</span><span class="link-card-arrow">↗</span><h3>Интеллект-карта</h3><p>Основные компоненты и функциональные направления ServerGuard.</p><span class="link-card-bottom">Открыть MindMap <span>→</span></span></a>
+        </div>
+      </section>
+
+      <section id="author" class="author-section card">
+        <div><span class="kicker">05 / АВТОР ПРОЕКТА</span><h2>Боровиков Н. В.</h2><p>Студент группы ИИ-24 · Учебный проект · 2026 год</p></div>
+        <a class="button button-primary" href="https://bot5.fbot.pw/" target="_blank" rel="noopener noreferrer">Перейти к работам <span>↗</span></a>
+      </section>
+      <footer class="footer"><span>✦ SERVER<span>GUARD</span> / 2026</span><span>Статическая визитка · GitHub Pages</span><a href="#top">Наверх ↑</a></footer>
+    </main>
+  </div>
+</body>
+</html>
